@@ -1,0 +1,5 @@
+{
+  "name": "FlipText - 180° Image Generator",
+  "description": "A mobile-ready utility that flips any input text or URL 180 degrees and saves it as a high-quality black-on-white image.",
+  "requestFramePermissions": []
+}
